@@ -1,0 +1,63 @@
+{
+    "build": {
+        "pdfviewer": {
+          "SampleorderJSON": {
+            "File Viewers & Editors": [
+              "PDF Viewer"
+            ]
+          }
+        },
+        "spreadsheet": {
+          "SampleorderJSON": {
+            "Grids": [
+              "Spreadsheet"
+            ]
+          }
+        },
+        "document-editor": {
+          "SampleorderJSON": {
+            "File Viewers & Editors": [
+              "DOCX Editor"
+            ]
+          }
+        },
+        "pptx-editor": {
+          "SampleorderJSON": {
+            "PPTX Viewers & Editors": [
+              "PPTX Editor"
+            ]
+          }
+        },
+        "pdf": {
+          "SampleorderJSON": {
+            "Document Processing Library": [
+              "PDF"
+            ]
+          }
+        },
+        "word": {
+          "SampleorderJSON": {
+            "Document Processing Library": [
+              "Word"
+            ]
+          }
+        },
+        "excel": {
+          "SampleorderJSON": {
+            "Document Processing Library": [
+              "Excel"
+            ]
+          }
+        },
+        "powerpoint": {
+          "SampleorderJSON": {
+            "Document Processing Library": [
+              "PowerPoint"
+            ]
+          }
+        }
+
+    }
+}
+
+ 
