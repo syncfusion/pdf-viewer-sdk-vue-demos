@@ -78,5 +78,8 @@
     "webpack": "5.94.0",
     "webpack-cli": "5.1.4",
     "serve": "*"
+  },
+  "scripts": {
+    "serve": "gulp serve"
   }
 }
