@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // The page is served from <root>/<component>/<sample>/, so the application root is two levels up.
+    (function () {
+        var segments = location.pathname.replace(/index\.html$/, '').split('/').filter(Boolean);
+        var root = '/' + segments.slice(0, Math.max(segments.length - 2, 0)).join('/');
+        document.write('<base href="' + (root.endsWith('/') ? root : root + '/') + '">');
+    })();
+    </script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syncfusion Vue Document Processing Sample</title>
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link href="styles/tailwind3.css" rel="stylesheet" />
+    <link href="opennew.css" rel="stylesheet" />
+    <script type="text/javascript" src="Syncfusion_License.js"></script>
+    <style>
+        #app #action-description,
+        #app #description {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+    <noscript><strong>JavaScript is required to view this sample.</strong></noscript>
+    <div class="sample-browser">
+        <div id="sample-header" class="sb-header" role="banner">
+            <div class="sb-header-left sb-left sb-table">
+                <div class="sb-header-item sb-table-cell">
+                    <div class="header-logo">
+                        <a href="https://ej2.syncfusion.com/home/vue.html" rel="noopener noreferrer">
+                            <div class="footer-logo"> </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="sb-header-splitter sb-download-splitter"></div>
+                <div class="sb-header-item sb-table-cell">
+                    <div id="sb-header-text" class="e-sb-header-text">
+                        <span class="sb-header-text-left">Essential Studio for Vue</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sb-header-right sb-right sb-table">
+                <div class="sb-header-item sb-table-cell">
+                    <div class="product-style">
+                        <div><a href="https://www.syncfusion.com/vue-components/">PRODUCT DETAILS</a></div>
+                    </div>
+                </div>
+                <div class="sb-header-item sb-table-cell sb-download-wrapper">
+                    <a href="https://www.syncfusion.com/downloads/essential-js2" target="_blank" rel="noopener noreferrer">
+                        <button id="download-now" class="sb-download-btn"><span class="sb-download-text">Download</span></button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="sample-bread-crumb" class="sb-bread-crumb">
+        <h1 class="sb-bread-crumb-text" id="nw-title"></h1>
+        <h2 class="sb-bread-crumb-text">
+            <div class="category-text bread-ctext"><a id="nw-component-link" href="#"><span id="nw-component"></span></a></div>
+            <div class="category-seperator sb-icons"> / </div>
+            <div class="crumb-sample" id="nw-sample"></div>
+        </h2>
+    </div>
+    <div class="control-content">
+        <div id="action-description"><div class="layout" id="actionDes"></div>
+            <a id="details" class="layout" href="#description-section"> More Details...</a>
+        </div>
+        <div id="app"></div>
+        <div id="description-section">Description</div>
+        <div id="description-target"></div>
+    </div>
+    <div class="sb-footer">
+        <div class="sb-footer-left">
+            <div class="sb-footer-links">
+                <a href="https://ej2.syncfusion.com/documentation/" target="_blank" rel="noopener noreferrer"><div class="sb-footer-link">Documentation</div></a>
+                <a href="https://www.syncfusion.com/forums/essential-js2" target="_blank" rel="noopener noreferrer"><div class="sb-footer-link">Forum</div></a>
+                <a href="https://syncfusion.com/blogs" target="_blank" rel="noopener noreferrer"><div class="sb-footer-link">Blog</div></a>
+                <a href="https://www.syncfusion.com/kb" target="_blank" rel="noopener noreferrer"><div class="sb-footer-link">Knowledge Base</div></a>
+            </div>
+            <div class="sb-footer-copyright">Copyright &copy; 2001-2026 Syncfusion<sup>&reg;</sup> Inc.</div>
+        </div>
+        <div class="sb-footer-logo">
+            <a href="https://www.syncfusion.com/" target="_blank" rel="noopener noreferrer"><div class="sb-footer-logo-icon"></div></a>
+        </div>
+    </div>
+</body>
+</html>
